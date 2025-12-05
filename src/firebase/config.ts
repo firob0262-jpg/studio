@@ -1,20 +1,19 @@
 // @ts-nocheck
 // DO NOT EDIT
 const firebaseConfig = {
-  apiKey: 'AIzaSyDsgjm6rEcDefvpGIMueOVvyhJ80I-Cqmk',
-  authDomain: 'studio-8297104235-d5076.firebaseapp.com',
-  projectId: 'studio-8297104235-d5076',
-  storageBucket: 'studio-8297104235-d5076.appspot.com',
-  messagingSenderId: '895341238206',
-  appId: '1:895341238206:web:689449af0f73ebbbcfcbef',
-  measurementId: '',
+  apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY,
+  authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID,
 };
 
 export function getFirebaseConfig() {
   if (!firebaseConfig || !firebaseConfig.apiKey) {
     throw new Error(
-      'No Firebase configuration object provided.' +
-        'Add your web app\'s configuration object to firebase-config.ts'
+      'No Firebase configuration object provided. ' +
+      'Add your web app\'s configuration object to .env file'
     );
   } else {
     return firebaseConfig;
