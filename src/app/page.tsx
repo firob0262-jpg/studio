@@ -1,3 +1,4 @@
+import MedicationAssistant from "@/components/medication/MedicationAssistant";
 import MedicationList from "@/components/medication/MedicationList";
 
 export default function Home() {
@@ -12,6 +13,8 @@ export default function Home() {
         </p>
       </section>
       
+      <MedicationAssistant />
+
       <MedicationList />
     </div>
   );

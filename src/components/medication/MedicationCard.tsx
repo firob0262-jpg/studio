@@ -22,7 +22,7 @@ export default function MedicationCard({ medication }: MedicationCardProps) {
   }
 
   return (
-    <Card className="flex flex-col h-full overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+    <Card id={medication.id} className="flex flex-col h-full overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1 scroll-mt-24">
       <CardHeader className="p-0">
         <div className="relative h-48 w-full">
           <Image
